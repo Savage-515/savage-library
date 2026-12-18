@@ -1,0 +1,61 @@
+# Savage Gaming Prompt Library — v6.3
+
+> Arabic/English prompt library for building Savage Gaming videos in HyperFrames: shared rules, video formats, and the publishing pack.
+
+Version v6.3 · built 2026-12-18 · sha256:a9c90e837659 · full text 127,295 characters.
+
+Each page is one self-contained topic. Every page has a plain markdown twin at the same path with index.md instead of index.html.
+
+## Start here
+- [ابدأ من هنا](/start/index.md): ابدأ من هنا والتشخيص
+
+## Platforms and workflow
+- [المنصات وطريقة الشغل](/platforms/index.md): المنصات وطريقة الشغل
+
+## Shared rules
+- [1. التغليف قبل المونتاج](/rules/01/index.md): PACKAGING - EVERY FORMAT, BEFORE THE EDIT
+- [2. الملفات ومسارات ميوز](/rules/02/index.md): FILES - MUSE LIBRARY PATHS
+- [3. مفيش لقطة متكررة](/rules/03/index.md): NO REUSED PLAY: ONE OR TWO REELS PER MATCH, DIFFERENT PLAYS
+- [4. نوع الدخل: ماتش ولا هايلايتس](/rules/04/index.md): INPUT TYPE - MATCH OR HIGHLIGHTS, DECLARED ONCE
+- [5. سجل اللعب المشترك — نسخة واحدة](/rules/05/index.md): THE SHARED PLAY REGISTER - ONE CANONICAL FILE
+- [6. القواعد اللي مش بتتكسر](/rules/06/index.md): THE UNBREAKABLE RULES
+- [7. قبل الشغل: تلات بوابات](/rules/07/index.md): PRE-FLIGHT - THREE GATES, BEFORE THE WORK AND NOT AFTER IT
+- [8. البناء: المسموح للأوامر](/rules/08/index.md): BUILD - WHAT THE COMMANDS MAY DO
+- [9. أول فريم والنهاية](/rules/09/index.md): FIRST FRAME AND THE END
+- [10. بنية الفيديو كله](/rules/10/index.md): WHOLE-VIDEO STRUCTURE - THE MIDDLE IS WHERE THEY LEAVE
+- [11. التسليم والفحص](/rules/11/index.md): DELIVERABLES AND CHECKS
+- [12. إصدارات الأدوات](/rules/12/index.md): TOOL VERSIONS
+- [13. البناء والتصدير بأوامر ffmpeg](/rules/13/index.md): BUILD AND EXPORT - THE FFMPEG COMMANDS
+- [14. شيت التسليم — واحد لكل ماتش](/rules/14/index.md): THE HANDOFF SHEET - ONE PER MATCH, FILLED BEFORE THE BUILD
+
+## Formats
+- [Format 1 — KILLS SHORT](/formats/01/index.md): vertical
+- [Format 2 — BEST MOMENT](/formats/02/index.md): vertical
+- [Format 3 — OUTPLAY](/formats/03/index.md): vertical
+- [Format 4 — ONE DECISION](/formats/04/index.md): vertical
+- [Format 5 — FLICKER JUMP SCARE](/formats/05/index.md): vertical, fixed 7.0s
+- [Format 6 — FLICKER ONLY](/formats/06/index.md): 
+- [Format 7 — FLICKER PREDICTION](/formats/07/index.md): vertical, fixed 11s core
+- [Format 8 — WTF MOMENT](/formats/08/index.md): vertical, about 8.2s max
+- [Format 9 — BUILD SHOWCASE](/formats/09/index.md): vertical, 8.5 to 12.0s
+- [Format 10 — FINAL FIGHT](/formats/10/index.md): vertical
+- [Format 11 — INSTANT REPLAY](/formats/11/index.md): vertical
+- [Format 12 — SOLO QUEUE STORY](/formats/12/index.md): vertical
+- [Format 13 — LONG VIDEO](/formats/13/index.md): 16:9, chapters.txt
+- [Format 14 — MILESTONE SESSION](/formats/14/index.md): 
+- [Format 15 — MATCH BREAKDOWN](/formats/15/index.md): 16:9, chapters.txt
+- [Format 16 — RANKED SESSION](/formats/16/index.md): 16:9, chapters.txt
+- [Format 17 — BUILD GUIDE](/formats/17/index.md): 16:9, chapters.txt
+- [Format 18 — SAVAGE DETAILS](/formats/18/index.md): vertical, 40-50s, no match footage
+
+## The three slots
+- [السلات التلاتة](/slots/index.md): السلات التلاتة
+
+## Publishing pack
+- [حزمة النشر](/pack/index.md): حزمة النشر
+
+## Change log
+- [Change log index](/changelog/index.md): 9 sections, every change with its evidence
+
+## Full text
+- [library.txt](/library.txt): the whole library in one file, 127,295 characters. Readers that cap a fetch at 50,000 characters will truncate it; use the per-page links above instead.

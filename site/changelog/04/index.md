@@ -1,0 +1,9 @@
+# Decisions, answered and written in
+
+```
+**11. Format 18, SAVAGE DETAILS, is approved.** Type: decision, made by him. He accepted that it breaks the rule that every frame comes from a ranked recording. Written with its own asset rules: his own captures of menus, skin pages, hero screens, item descriptions and patch notes, plus hero art generated in his Google Flow account. The entry states what it needs that a match does not (a capture session before building, a patch-note screenshot when the detail comes from a patch, one generated hero image, the detail checked against the current patch on the day it is built) and how it is packaged with no gameplay to hook on (frame 0 is the detail itself, the claim is the hook, the bed is the platform's licensed track because there is no game audio, the title carries the searchable noun and the number). Generated art is limited to identifying the hero, is never presented as gameplay, and carries the platform's AI label where one is offered. FILES and WORKFLOW both gained the screen and patch-note inputs, and the cover slug list gained details.
+
+**12. All three series run, not one.** Type: decision, made by him. The "pick one series" recommendation is dropped from the proposal. THE THREE SLOTS part names them HERO FILE, RATE THIS PLAY and SAVAGE DETAILS, allows all three in the same week, and fixes what repeats every episode: the title prefix, the opening, the closing question, and the cover layout. What changes each episode is only the hero, the play or the details.
+
+**13. Instagram and Facebook are measured through Muse.** Type: not a rule change, a change to the unverified list. The Instagram gap in PLATFORMS is replaced by a note that both are read through Meta's own agent, so their numbers arrive like the others. Nothing about the Instagram build changes, and the clean master still goes there.
+```
