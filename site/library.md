@@ -1,6 +1,6 @@
-# Savage Gaming — Prompt Library v6.5
+# Savage Gaming — Prompt Library v6.6
 
-Version v6.5 · 2026-12-19 · the whole library in one plain-markdown file.
+Version v6.6 · 2026-12-20 · the whole library in one plain-markdown file.
 Every rule, every format, the handoff sheet and the publishing pack, in the order the page reads them.
 
 ## Start here and the diagnosis
@@ -186,7 +186,7 @@ END
 ### BUILD - WHAT THE COMMANDS MAY DO
 *البناء: المسموح للأوامر*
 
-The build is ffmpeg, and only the filters the pack names are allowed: trim, atrim, setpts=PTS-STARTPTS, asetpts=PTS-STARTPTS, scale, crop, fps, concat, drawtext, overlay, format, and, for the one grade below and for nothing else, unsharp, eq and the blend that performs the loop-closing dissolve; and, once per file at most, the blend that performs the single join transition. Nothing else is added to a filter graph: no zoom, no pan, no speed change, no freeze frame, no colour grade, no blur, no sharpening, no noise filter, no equaliser. 1x is the only speed: a setpts divisor or an atempo is a defect, not a choice.
+The build is ffmpeg, and only the filters the pack names are allowed: trim, atrim, setpts=PTS-STARTPTS, asetpts=PTS-STARTPTS, scale, crop, fps, concat, drawtext, overlay, format, zoompan, tpad, and, for the one grade below and for nothing else, unsharp, eq and the blend that performs the loop-closing dissolve; and, once per file at most, the blend that performs the single join transition. For vertical clips only, zoompan is allowed once per clip, with d=1 at the source frame rate and the output dimensions unchanged, solely for the bounded punch-in in FOUR TESTED VERTICAL EDITS; it adds or interpolates no frames. tpad is allowed only with stop_mode=clone on an isolated one-frame segment containing the decisive killing-blow frame, for that rule’s single 0.2–0.6s hold, then the segment is joined back at that same point. Never use tpad to pad the end of the file. Nothing else is added to a filter graph: no other zoom, no pan, no speed change, no other freeze frame, no colour grade, no blur, no sharpening, no noise filter, no equaliser. 1x is the only speed: a setpts divisor or an atempo is a defect, not a choice.
 ONE TRANSITION, AT THE JOIN, AT MOST ONE PER FILE
 A transition is allowed now, on these terms and no others: one short transition per file, at the join between two segments, and never inside a segment. It is the only place a blend may be used beyond the loop-closing dissolve. A file with no transition is still correct, and a second transition in the same file is a defect.
 THE ONE GRADE - ONE CONSTANT AND ONE MEASURED TARGET
@@ -432,6 +432,26 @@ Copy this block, fill every line, and send it with the match. A blank line in a 
     hero.png        /home/hatch/workspace/user/media_library/image/hero.png
     cover template  /home/hatch/workspace/user/media_library/image/cover-template-1080x1920.png
     register        /home/hatch/workspace/user/files/used-plays.txt
+
+### FOUR TESTED VERTICAL EDITS
+*أربع قواعد رأسية للاختبار*
+
+These shared rules apply to every vertical format. A device named here counts as named under NO DEVICE A FORMAT DOES NOT NAME and overrides a format’s blanket no-effect or no-text ban. A format’s specifically named effect or text instruction still wins.
+
+CUT FROM MOMENT TO MOMENT
+Cut straight from one kill or payoff to the next. Leave no dead air between moments and do not linger on the walk-up or retreat. This sets the rhythm between moments; it does not remove the single short join transition allowed under ONE TRANSITION, AT THE JOIN.
+
+ONE FREEZE ON THE FINAL KILL
+On each clip, hold an exact clone of the decisive killing-blow frame from its final kill for 0.2 to 0.6 seconds, then continue the clip. Isolate that frame and insert the cloned hold at the same point, not at the file’s end. Never freeze another kill or hold longer than 0.6 seconds.
+
+ONE PUNCH-IN ON THE KILL
+On the decisive hit, use one digital push-in from 100 percent to about 112 percent over roughly six source frames, then ease back at the source frame rate, without adding or interpolating frames. One per clip, never continuous movement. Keep the kill banner and health readout fully visible.
+
+ONE TEXT STINGER, TIED TO THE ACTION
+At most one short action-tied stinger, two to four words. This cap does not replace text a format specifically names. No follow-me, like-and-share or thank-you stickers anywhere.
+
+BASIS AND LIMITS
+The effects seen across my five highest-view TikTok posts are hard cuts, freeze holds and sticker text. None uses a transition, zoom or speed ramp; there is no added sound design. Two use licensed music, which is not carried over. Views correlate with performance but do not prove what caused it. The cuts, freeze and action-tied line carry over; the punch-in is the one addition the review seats agreed on. Test all four on current clips rather than assuming they work.
 
 ## The 18 formats
 
