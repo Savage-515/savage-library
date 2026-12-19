@@ -1,4 +1,4 @@
-# Start here and the diagnosis — Savage Gaming library v6.4
+# Start here and the diagnosis — Savage Gaming library v6.5
 
 ### HOW TO USE
 *طريقة الاستخدام*
