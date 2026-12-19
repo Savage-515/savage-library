@@ -1,4 +1,4 @@
-# Platforms and workflow — Savage Gaming library v6.5
+# Platforms and workflow — Savage Gaming library v6.6
 
 ### PLATFORMS
 *المنصات*
