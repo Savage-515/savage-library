@@ -18,6 +18,11 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - name: Stamp the commit into the page footer
+        run: |
+          SHORT=$(echo "${GITHUB_SHA}" | cut -c1-12)
+          grep -rl '{{COMMIT}}' site | xargs -r sed -i "s/{{COMMIT}}/${SHORT}/g"
+          grep -n 'commit' site/index.html | head -3
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
