@@ -1,6 +1,6 @@
-# Savage Gaming — Prompt Library v6.4
+# Savage Gaming — Prompt Library v6.5
 
-Version v6.4 · 2026-12-19 · the whole library in one plain-markdown file.
+Version v6.5 · 2026-12-19 · the whole library in one plain-markdown file.
 Every rule, every format, the handoff sheet and the publishing pack, in the order the page reads them.
 
 ## Start here and the diagnosis
@@ -10,7 +10,7 @@ Every rule, every format, the handoff sheet and the publishing pack, in the orde
 
 Send this file to the builder, then one line: Build ONLY Format N. Send the match's handoff sheet with it, and nothing else.
 The handoff sheet is the only place a match's own facts live: the match ID, the Muse path of the match file, the Windows path of the register's laptop copy, the hero, the kill windows and the counted kills, the crop window, the current register contents, the existing ledgers for that match, and the packaging lines. A build with no sheet, or with an empty kill section where the format needs kills, stops and reports. The builder reads those facts from the sheet and guesses none of them.
-If something is not in the footage, leave it out and say so; nothing is claimed about the meta, a patch, a rank or a result unless a real screen shows it. Every word on screen is English, on every platform and in every format, the hook included; the TikTok caption is Arabic.
+If something is not in the footage, leave it out and say so; nothing is claimed about the meta, a patch, a rank or a result unless a real screen shows it. All platform copy and on-screen text is English on all four platforms, including TikTok captions and hooks.
 A reviewer reads the document, never a condensation of it. If a model or a channel cannot take the full text, say so and use another route; a summary that drops one qualifier produces a confident wrong answer, and a confident wrong answer is worse than no answer because it arrives wearing the authority of a review.
 IT RUNS ON MUSE. Muse is the machine: Ubuntu 24.04, x86_64, home /home/hatch, workspace /home/hatch/workspace, 150 GB disk, 4 cores, 7.8 GB RAM, /tmp a 512 MB tmpfs, persistent home. The build is bash and ffmpeg on Muse, and the commands are written out in BUILD AND EXPORT. There is no HyperFrames, no Studio GUI, no Windows and no drive letter anywhere in this file. HyperFrames 0.10.46 installs on Muse but cannot render there: its home directory is group-writable, so it refuses to install or run Chrome, and without Chrome there is no render. ffmpeg is what works on Muse and it has already produced a real 1080x1920 H.264 file there. Where a step genuinely needs a browser or a GUI, this file says so and gives no command.
 
@@ -38,7 +38,7 @@ Facebook: https://www.facebook.com/savagegaming.515
 On-screen handle, exactly: @Savagegaming.515
 The YouTube link is current; it is swapped the day the handle changes.
 Vertical shorts (1080x1920) go to Shorts, TikTok, Reels and Facebook Reels; the 16:9 videos (13, 14-L, 15, 16, 17) go to YouTube and Facebook. Post at 14:00 Cairo time as the starting slot, moved only on the account's own numbers.
-Language by platform: English on YouTube, Instagram and Facebook; Arabic on TikTok. The TikTok caption is the only Arabic, and it is written on the same English render: there is no second render.
+Language: English only on all four platforms: YouTube, TikTok, Instagram and Facebook. Each platform gets its own English caption, tailored to that platform.
 Instagram and Facebook are measured through Muse, Meta's own agent, so their numbers arrive the same way YouTube's and TikTok's do. Nothing about the Instagram build changes: the English render is posted there as before.
 
 ### WORKFLOW
@@ -49,7 +49,7 @@ Instagram and Facebook are measured through Muse, Meta's own agent, so their num
 3. Fill the handoff sheet for that match from the footage, before anything is cut.
 4. Send this file, the sheet and "Build ONLY Format N". The build reads the register, cuts with ffmpeg, measures the render, writes the ledger and appends the register line.
 5. English render: the format's command as written, the hook drawn with drawtext on frame 0, <slug>-en.mp4.
-6. Look at the render, choose each platform's music inside that platform's own library, upload the same file natively, and log it the same day.
+6. Look at the render, confirm the original game audio is intact, upload the same file natively, and log it the same day. Do not add music at publish time.
 Format 18 has no match: steps 1 to 4 become a capture session in the menus plus the generated hero art, and the sheet carries those paths the way it carries a match path.
 
 ## Shared rules
@@ -229,10 +229,10 @@ The best short on this channel ran 47 seconds and held 13 seconds on average. So
 
 AUDIO
 The match's own game audio is the only continuous bed, and it is always safe. Mute the sting and the end card on the 16:9 formats; a vertical reel carries neither.
-Music is allowed now, on one condition: the track comes from the platform's own licensed library, chosen inside that platform, and the same track is never carried to another platform. TikTok sound from TikTok, Instagram audio from Instagram, YouTube audio from the YouTube Audio Library, Facebook audio from the Facebook Sound Collection. Never a track from another app's library, never a downloaded track, never a CapCut library track.
-Because of that, music is a publishing step, not a build step. The build exports each render with game audio only, and each platform gets its own bed at publish time, so one reel published to four platforms carries four different beds.
+Keep the original game audio as recorded. Sound effects only, when a format names one and the effect is clearly licensed for commercial use; never add music anywhere, in the build or at publishing, on any platform.
+The original game audio stays as the bed on every format with gameplay. A format with no game audio gets no music bed.
 A sound effect only where the format names one, about 12 dB under the game audio. Either source is allowed: the effects bundled with the tool, or an outside file. The condition is the rights, not where the file came from: the effect has to be clear to use commercially, and one whose licence is not clear is not used. The effect is mixed into the match audio before the final encode, so the reel still carries exactly one audio stream. Absent, drop it and report. Record with the in-game music at zero; a recording that carries it is muted there or left out, and it is reported.
-In the ffmpeg commands the match audio is carried by atrim and asetpts alone, and it is the only bed. An approved effect is mixed into that bed before the final encode: a second input only for the effect, its level 12 dB under the game audio, and the mix is what is encoded. The output is still exactly one audio stream, at the match's original pitch and speed. No music, no voiceover, no atempo, no loudnorm, no equaliser, and no second input that is not an approved effect. Format 18 has no match audio, so its master is silent and the platform's licensed track is the only bed.
+In the ffmpeg commands the match audio is carried by atrim and asetpts alone, and it is the only bed. An approved effect is mixed into that bed before the final encode: a second input only for the effect, its level 12 dB under the game audio, and the mix is what is encoded. The output is still exactly one audio stream, at the match's original pitch and speed. No music, no voiceover, no atempo, no loudnorm, no equaliser, and no second input that is not an approved effect. Format 18 has no game audio or music bed, so it stays silent.
 
 ### DELIVERABLES AND CHECKS
 *التسليم والفحص*
@@ -487,7 +487,7 @@ Real self-contained clips of 3.0 to 8.0s at 1x that read alone, spread across th
 18 SAVAGE DETAILS - vertical, 40-50s, no match footage. A listicle of 3 to 5 real details from the game's own screens: a menu, a skin page, a hero screen, an item description or a patch note. This format breaks the rule that every frame comes from a ranked recording, and he has accepted that: the footage here is the game's own screens plus generated hero art, and nothing else.
 Sources: his own captures of those screens, his own patch-note screenshots, and hero art generated in his Google Flow account, which is signed in and working. Never redraw an interface, never type a number the screen does not show, never a data-mined value, never another channel's screenshot, never a leak. Patch text is quoted as the screen spells it, and the patch it came from is named in the ledger. A detail that cannot be shown on a real screen is not in the episode.
 Generated art does one job: it identifies the hero. It is never presented as gameplay, never a fake skin, stat, rank, item or kill banner, and it carries the platform's AI-generated label wherever the platform offers one. If Flow returns art that does not read as that hero, drop the art and build on screens only; never stretch a near-match into place.
-Structure, since there is no play to open on and no game audio: frame 0 is the detail itself, the screen region carrying the fact, with up to four words; 0.0-2.0 states the claim; then 3 to 5 details of 6.0-12.0s each, each carrying its number and a four-word label, the strongest detail first; one 2.0s closing question in text, then the cut back onto frame 0. The bed is the platform's licensed track, chosen per platform at publish time, because there is no game audio underneath. The hook is the claim on screen, which makes 18 the one format where the on-screen text is the hook.
+Structure, since there is no play to open on and no game audio: frame 0 is the detail itself, the screen region carrying the fact, with up to four words; 0.0-2.0 states the claim; then 3 to 5 details of 6.0-12.0s each, each carrying its number and a four-word label, the strongest detail first; one 2.0s closing question in text, then the cut back onto frame 0. No music is added, as Format 18 has no game audio. The hook is the claim on screen, which makes 18 the one format where the on-screen text is the hook.
 Cover: generated hero art on the black, sampled red and white palette, with the part number, and no interface that does not exist in the game. Packaging: the title carries the searchable noun, the hero or the item, plus the number; the caption's first line is the claim; the closing question is the pinned comment.
 What it needs that a match does not: a capture session in the menus before any building, a patch-note screenshot whenever the detail comes from a patch, one generated hero image, and a written claim he can stand behind. It also needs the detail checked against the current patch on the day it is built; a detail that changed is dropped, not updated from memory.
 
@@ -507,13 +507,13 @@ No other series prefix is used, no other numbering, and the three never share a 
 ### PUBLISHING PACK ESSENTIALS
 *حزمة النشر*
 
-Language by platform: English on YouTube, Instagram and Facebook; Arabic on TikTok. One caption per platform, never the same text on all four, and the TikTok caption is the only one written in Arabic. The hook is English on every platform, whatever the caption's language.
+Language: English only on all four platforms: YouTube, TikTok, Instagram and Facebook. One English caption per platform, tailored to that platform, never the same text on all four. The hook is English on every platform.
 Hashtag order follows the audience: Indonesia first, then the Philippines and Malaysia. YouTube Studio puts Indonesia at 48.7 percent of views against 11.2 for the Philippines, so #MLBBIndonesia is the lead tag wherever an Indonesian tag belongs, and a Filipino or Malaysian tag follows it, never leads it.
 Three to five tags per post, inside the platform's own cap: TikTok 3, Instagram 5, Facebook 3, YouTube description 3 including #Shorts. No bilingual tag blocks, no tag walls, no repeated tag sets across platforms. YouTube tags are a separate field: spelling variants of the hero, the game and the channel. #FYP, #Viral and #ExplorePage promise nothing.
 #jokimlbb and its variants are never used, on any platform: they are account-boosting tags, not audience tags.
 Hashtags, in this order: #MLBBIndonesia first where an Indonesian tag belongs, then #<HERO> #MLBB #MobileLegends #SavageGaming, then one that fits from #MLBBGameplay #MLBBOutplay #MLBBMoments #MLBBFlicker #MLBBTeamfight #MLBBBuild #MLBBReplay #MLBBFunny. Drop from the end where the cap is lower, and never the hero.
-Music, per platform, chosen inside the platform's own library at publish time: TikTok sound on TikTok, Instagram audio on Instagram, YouTube Audio Library on YouTube, Facebook Sound Collection on Facebook. Never the same track on two platforms, never a track from another app's library. Game audio stays the bed underneath.
-Upload natively, one clean file per platform: no other platform's mark, no border, no letterbox, no speed change applied to a finished file. The English render goes to every platform, TikTok included, with the TikTok caption in Arabic.
+Keep the original game audio as recorded. No music is added to the build or at publishing, on any platform. Sound effects are the only addition allowed, when a format names one and the effect is clearly licensed for commercial use.
+Upload natively, one clean file per platform: no other platform's mark, no border, no letterbox, no speed change applied to a finished file. Use the English render on all four platforms; captions, descriptions, hashtags and on-screen text are English.
 No placeholders, no number unless you counted it in the footage, nothing the footage does not show. Never mention the official MLBB account or a large account; a teammate only if they agreed. No cold open: the first two seconds are the play, and in 18 they are the claim, because 18 has no play. Answer the first comments with a question.
 Fields in order: hook line, YouTube title, cover copy, question. The hook is on frame 0 in every vertical reel, two to four words; the caption's first line repeats it as a sentence.
 Log every post: platform, language, format, hero, hook, date, time, duration, the ffmpeg version line, engaged views, average percentage viewed, average view duration, completion, rewatches, shares, saves, comments, follows. Rank by average percentage viewed and engaged views, never by public views: a public view is counted the moment a Short starts to play.
