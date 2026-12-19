@@ -1,4 +1,4 @@
-# Shared rules — Savage Gaming library v6.5 (part 2 of 2)
+# Shared rules — Savage Gaming library v6.6 (part 2 of 2)
 
 Each clip opens on the first frame of that kill's action, found by looking at the frames. This is the only human step in the build. The builder may move the in point by eye, and the clip is accepted only when all four checks pass against the ledger before the encode: the clip length lands inside the format window; the kill's banner is present and falls at least 1.0s before the clip's end; the gap to the previous clip is at most 2.0s of source; and the in point is at most 3.0s before the banner. If the gap check fails, the builder first moves the in point later until the gap is 2.0s or less; if that would push the in point past 3.0s before the banner, the clip falls back to the fixed window of 3.0s before the banner to 2.0s after it, and the ledger records that the fallback was used and which check forced it. No clip ships without passing all four. The 3c build had one unresolved in point, kill 3, and a 5.0s gap spanning three clips; both would have failed this test.
 
@@ -146,3 +146,23 @@ Copy this block, fill every line, and send it with the match. A blank line in a 
     hero.png        /home/hatch/workspace/user/media_library/image/hero.png
     cover template  /home/hatch/workspace/user/media_library/image/cover-template-1080x1920.png
     register        /home/hatch/workspace/user/files/used-plays.txt
+
+### FOUR TESTED VERTICAL EDITS
+*أربع قواعد رأسية للاختبار*
+
+These shared rules apply to every vertical format. A device named here counts as named under NO DEVICE A FORMAT DOES NOT NAME and overrides a format’s blanket no-effect or no-text ban. A format’s specifically named effect or text instruction still wins.
+
+CUT FROM MOMENT TO MOMENT
+Cut straight from one kill or payoff to the next. Leave no dead air between moments and do not linger on the walk-up or retreat. This sets the rhythm between moments; it does not remove the single short join transition allowed under ONE TRANSITION, AT THE JOIN.
+
+ONE FREEZE ON THE FINAL KILL
+On each clip, hold an exact clone of the decisive killing-blow frame from its final kill for 0.2 to 0.6 seconds, then continue the clip. Isolate that frame and insert the cloned hold at the same point, not at the file’s end. Never freeze another kill or hold longer than 0.6 seconds.
+
+ONE PUNCH-IN ON THE KILL
+On the decisive hit, use one digital push-in from 100 percent to about 112 percent over roughly six source frames, then ease back at the source frame rate, without adding or interpolating frames. One per clip, never continuous movement. Keep the kill banner and health readout fully visible.
+
+ONE TEXT STINGER, TIED TO THE ACTION
+At most one short action-tied stinger, two to four words. This cap does not replace text a format specifically names. No follow-me, like-and-share or thank-you stickers anywhere.
+
+BASIS AND LIMITS
+The effects seen across my five highest-view TikTok posts are hard cuts, freeze holds and sticker text. None uses a transition, zoom or speed ramp; there is no added sound design. Two use licensed music, which is not carried over. Views correlate with performance but do not prove what caused it. The cuts, freeze and action-tied line carry over; the punch-in is the one addition the review seats agreed on. Test all four on current clips rather than assuming they work.
