@@ -1,11 +1,19 @@
-# Change log — Savage Gaming library v6.4 (part 1 of 2)
+# Change log — Savage Gaming library v6.5 (part 1 of 2)
 
-### v6 to v6.4 change log — each change marked as a correction or as a decision
-*سجل تغييرات v6.4*
+### v6 to v6.5 change log — each change marked as a correction or as a decision
+*سجل تغييرات v6.5*
 
-# v6 to v6.4 change log
+# v6 to v6.5 change log
 
-Not part of the library text. This records, for each change in v6 to v6.4, whether it is a correction (evidence proves the old rule wrong) or a decision (his to make), what it replaces, and where it sits.
+Not part of the library text. This records, for each change in v6 to v6.5, whether it is a correction (evidence proves the old rule wrong) or a decision (his to make), what it replaces, and where it sits.
+
+## v6.5 - 19 December 2026
+
+**1. All four platforms are English only.**
+Type: correction. Ahmed cancelled Arabic on TikTok and everywhere else on 19 December. The remaining Arabic-on-TikTok rule is removed; each platform keeps its own English caption.
+
+**2. Music stays out on every platform, with sound effects only.**
+Type: correction. Ahmed's 10 December instruction was to keep the original game audio, allow sound effects only and keep music out on every platform. A sound effect is used only where a format names one and its commercial-use rights are clear.
 
 ## v6.4 - 19 December 2026
 
