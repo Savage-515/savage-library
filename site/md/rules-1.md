@@ -1,4 +1,4 @@
-# Shared rules — Savage Gaming library v6.4 (part 1 of 2)
+# Shared rules — Savage Gaming library v6.5 (part 1 of 2)
 
 ### PACKAGING - EVERY FORMAT, BEFORE THE EDIT
 *التغليف قبل المونتاج*
