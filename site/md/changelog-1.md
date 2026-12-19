@@ -1,11 +1,17 @@
-# Change log — Savage Gaming library v6.5 (part 1 of 2)
+# Change log — Savage Gaming library v6.6 (part 1 of 2)
 
-### v6 to v6.5 change log — each change marked as a correction or as a decision
-*سجل تغييرات v6.5*
+### v6 to v6.6 change log — each change marked as a correction or as a decision
+*سجل تغييرات v6.6*
 
-# v6 to v6.5 change log
+# v6 to v6.6 change log
 
-Not part of the library text. This records, for each change in v6 to v6.5, whether it is a correction (evidence proves the old rule wrong) or a decision (his to make), what it replaces, and where it sits.
+Not part of the library text. This records, for each change in v6 to v6.6, whether it is a correction (evidence proves the old rule wrong) or a decision (his to make), what it replaces, and where it sits.
+
+## v6.6 - 20 December 2026
+
+**1. Four shared vertical editing rules.** Type: decision. Approved by Ahmed on 20 December 2026 at 00:21:43 EET. The shared rules add moment-to-moment cutting, one cloned final-kill freeze, one bounded punch-in, and at most one short action-tied text stinger across every vertical format. The one short join transition remains; the new rhythm rule is not a transition ban. The build whitelist permits zoompan only at d=1 and the source frame rate with no added or interpolated frames, and tpad only on an isolated killing-blow frame, cloned and rejoined at that point. A device named in the shared rules counts under NO DEVICE A FORMAT DOES NOT NAME. A format-specific effect or text instruction still wins over the shared defaults. No format was changed or added.
+
+Evidence: The five highest-view TikTok posts use hard cuts, freeze holds and sticker text. None uses a transition, zoom or speed ramp, and there is no added sound design. Two use licensed music, which is not carried over. View counts correlate with performance but do not prove cause. Test the four rules on current clips.
 
 ## v6.5 - 19 December 2026
 
