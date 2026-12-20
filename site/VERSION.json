@@ -1,8 +1,8 @@
 {
-    "version": "v6.7.1",
-    "date": "2026-12-20",
-    "commit": "{{COMMIT}}",
-    "sha256": "2eaaf0bf4c84",
-    "chars": 87819,
-    "pages": 1
+     "version": "v6.7.2",
+     "date": "2026-12-20",
+     "commit": "{{COMMIT}}",
+     "sha256": "55cd0907964f",
+     "chars": 88168,
+     "pages": 1
 }
