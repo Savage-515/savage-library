@@ -1,4 +1,4 @@
-# The 18 formats — Savage Gaming library v6.6
+# The 18 formats — Savage Gaming library v6.7
 
 ### THE 18 FORMATS
 *الـ١٨ فورمات*
