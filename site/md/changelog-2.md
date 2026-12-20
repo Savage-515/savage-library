@@ -1,4 +1,4 @@
-# Change log — Savage Gaming library v6.7 (part 2 of 2)
+# Change log — Savage Gaming library v6.7.1 (part 2 of 2)
 
 The heading is now "THE ONE GRADE - ONE CONSTANT AND ONE MEASURED TARGET", because only the luma unsharp and the dissolve are still constant. The grade paragraph no longer carries eq saturation 1.06: it lists the unsharp and the dissolve, and it says in its second sentence that saturation is not a constant in that list and points at THE GRADE - SATURATION AS A TARGET, NOT A SWITCH directly below. The amendment sentence in that block names the new heading, so the reference still resolves. The 1.06 that survives is in the measured evidence, where it is the multiplier that produced a recorded measurement rather than an instruction.
 
