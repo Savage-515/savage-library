@@ -1,11 +1,19 @@
-# Change log — Savage Gaming library v6.7 (part 1 of 2)
+# Change log — Savage Gaming library v6.7.1 (part 1 of 2)
 
-### v6 to v6.7 change log — each change marked as a correction or as a decision
-*سجل تغييرات v6.7*
+### v6 to v6.7.1 change log — each change marked as a correction or as a decision
+*سجل تغييرات v6.7.1*
 
-# v6 to v6.7 change log
+# v6 to v6.7.1 change log
 
-Not part of the library text. This records, for each change in v6 to v6.7, whether it is a correction (evidence proves the old rule wrong) or a decision (his to make), what it replaces, and where it sits.
+Not part of the library text. This records, for each change in v6 to v6.7.1, whether it is a correction (evidence proves the old rule wrong) or a decision (his to make), what it replaces, and where it sits.
+
+## v6.7.1 - 20 December 2026
+
+**1. The rules-1 chunk brought back in step with the whole file.** Type: correction. site/md/rules-1.md carried the older build whitelist sentence, without zoompan and tpad and without the two sentences that bound them: the d=1 punch-in on vertical clips, and tpad allowed only with stop_mode=clone on the isolated killing-blow frame. The whole file has carried the longer sentence since v6.6, so the slice a fetcher read did not match the whole file. It now does. All nine chunks were checked line by line against library.md: rules-2, start, platforms, formats, slots and pack are faithful, and changelog-1 and changelog-2 are not part of library.md by design.
+
+**2. The tool routing table.** Type: decision, from Ahmed on 20 December 2026 at 14:48. One tool per job: Librosa for cut timing and finding the hit in the audio; Video Shotcraft for transitions and cards, rendering with Remotion inside its own template; Manim for animated numbers; PixelFX for sparks and pixel wipes, with its 8-bit sticker caveat; no tool for clip selection, which stays a human and rule decision; covers from the same HyperFrames project as the video; and HyperFrames for final assembly and render. The four analysis and effect tools run on Muse; the render is HyperFrames on his PC.
+
+**3. The cover rule.** Type: decision, Ahmed picked style 2 on 20 December 2026 at 14:55. The block carries every number, the reasoning in one line, the two styles that lost and why, and his general rule of 14:49 that words on a cover or on the video are always styled, never a plain white line, with one accent colour from the brand.
 
 ## v6.7 - 20 December 2026
 
