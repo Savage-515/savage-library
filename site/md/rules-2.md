@@ -1,4 +1,4 @@
-# Shared rules — Savage Gaming library v6.7.1 (part 2 of 2)
+# Shared rules — Savage Gaming library v6.7.2 (part 2 of 2)
 
 Each clip opens on the first frame of that kill's action, found by looking at the frames. This is the only human step in the build. The builder may move the in point by eye, and the clip is accepted only when all four checks pass against the ledger before the encode: the clip length lands inside the format window; the kill's banner is present and falls at least 1.0s before the clip's end; the gap to the previous clip is at most 2.0s of source; and the in point is at most 3.0s before the banner. If the gap check fails, the builder first moves the in point later until the gap is 2.0s or less; if that would push the in point past 3.0s before the banner, the clip falls back to the fixed window of 3.0s before the banner to 2.0s after it, and the ledger records that the fallback was used and which check forced it. No clip ships without passing all four. The 3c build had one unresolved in point, kill 3, and a 5.0s gap spanning three clips; both would have failed this test.
 
