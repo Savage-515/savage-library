@@ -1,11 +1,24 @@
-# Change log — Savage Gaming library v6.6 (part 1 of 2)
+# Change log — Savage Gaming library v6.7 (part 1 of 2)
 
-### v6 to v6.6 change log — each change marked as a correction or as a decision
-*سجل تغييرات v6.6*
+### v6 to v6.7 change log — each change marked as a correction or as a decision
+*سجل تغييرات v6.7*
 
-# v6 to v6.6 change log
+# v6 to v6.7 change log
 
-Not part of the library text. This records, for each change in v6 to v6.6, whether it is a correction (evidence proves the old rule wrong) or a decision (his to make), what it replaces, and where it sits.
+Not part of the library text. This records, for each change in v6 to v6.7, whether it is a correction (evidence proves the old rule wrong) or a decision (his to make), what it replaces, and where it sits.
+
+## v6.7 - 20 December 2026
+
+**1. The audience is Egypt and the Gulf, in English throughout.** Type: decision, from his voice note of 20 December 2026 at 01:49 EET. In Arabic: "عايزك تخلي كل المواعيد والاستهداف والهاشتاجات والوصف وكل حاجة للشرق الأوسط يعني دول الخليج ومصر وكده بس زي ما إحنا ماشيين بالإنجليزي." In one line: make every slot, the targeting, the hashtags, the description and everything for the Middle East, meaning the Gulf countries and Egypt, and keep it English the way we have been.
+The audience line in PACKAGING and in PUBLISHING PACK ESSENTIALS now names Egypt and the Gulf, and the hashtag order starts with the game's own English tags. The Indonesian tag is gone from every rule and no Arabic tag replaces it: no Egyptian or Gulf tag has the reach of #MLBB and #MobileLegends, so a regional tag would only lead the block with a weaker tag. The 48.7 percent Indonesia reading that set the old order is recorded as history, not as a target.
+
+**2. The slot is 19:00 Cairo, not 14:00.** Type: decision, from the same voice note. 19:00 Cairo is 20:00 in Riyadh and 21:00 in Dubai, the one hour that puts Egypt and the Gulf in prime time together. The days are the pattern already in the queue, Friday, Sunday, Monday and Wednesday. Nothing else about a slot changed.
+
+**3. The first-frame rule, restated and its number labelled.** Type: correction. The first frame is now the hardest moment of the clip and the effect comes after it. The 2.0 second figure stays and is labelled a working rule rather than a measured finding, because his own 18 December reels point the other way: a 0.7 second bumper lost 66 percent of viewers and a 4.4 second one lost 56 percent. It moves to 4.0 seconds only after three more shorts still lose more than 60 percent inside the first two seconds.
+
+**4. One ask, in the last second.** Type: decision, approved by Ahmed on 20 December 2026 at 14:01 EET. The publishing pack now carries the CTA: one ask, in the last second of the video over the last kill, and the last line of the caption, a question answerable in two words that promises nothing the video does not give. The question a format pins as its first comment is that ask, not a second one. The evidence behind it is the pair of reels he sent on 20 December: the one that asked viewers for one word in the comments took 725 comments, and the cleaner one that asked for nothing took 3 reactions.
+
+**5. The frozen copies carry a notice.** Type: decision. The two deed.page copies of the library now open with one line saying they are frozen and naming savage-515.github.io/savage-library/ as the live source.
 
 ## v6.6 - 20 December 2026
 
