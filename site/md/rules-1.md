@@ -1,4 +1,4 @@
-# Shared rules — Savage Gaming library v6.7 (part 1 of 2)
+# Shared rules — Savage Gaming library v6.7.1 (part 1 of 2)
 
 ### PACKAGING - EVERY FORMAT, BEFORE THE EDIT
 *التغليف قبل المونتاج*
@@ -10,6 +10,15 @@ Every video is packaged before it is cut. Packaging is part of the video, not de
 4. FIVE FIXED HASHTAGS, in this order: #MLBB #MobileLegends #<HERO> #SavageGaming, the game's own English tags leading because no Egyptian or Gulf tag has their reach, and one gameplay tag after them where the platform has room. The hero's name is a hashtag on every post, spelled as the game spells it, because the title no longer carries it. Anything beyond them still follows the platform caps below. Where a platform's cap is lower, drop from the end and never the hero: on TikTok the three are #MLBB #MobileLegends #<HERO>.
 5. ONE QUESTION to pin as the first comment: binary, or a pick between two things the video actually shows. Never a question the video already answers, never "rate this 1 to 10", never an open "what do you think".
 The hook and the question are different jobs: the hook stops the scroll, the question starts a comment. A video without a title and a hook is not finished: it is not cut, not exported and not published. If the title or the hook is missing, stop and report it before the build.
+
+### COVER AND THUMBNAIL - ONE STYLE, AND ITS NUMBERS
+*الغلاف*
+
+Style 2, picked by Ahmed on 20 December 2026 at 14:55, and its numbers are written here so any build reproduces it exactly rather than approximating it.
+Noto Sans Black at 221 px, cap height 158, line gap 30. A red slab, #C0392B, extends 40 px beyond the word on each side and 13 px above and below it. The lockup is rotated -4 degrees and the text is white. The S glyph sits at 64 px, with SAVAGE GAMING at 28 px and 7 px tracking, 22 px above the first line. The whole lockup sits at x=128 y=262, in the upper third of a 1080x1920 frame.
+Why this one: the red bar gives one strong shape at feed size, the mark keeps the channel signature on every cover, and it leaves the gameplay and the hero clear.
+Two styles lost and are not to be rebuilt: the full-width lower-third lockup, because it covers the ability icons, and the minimal centred version, because it is too quiet for TikTok and Reels.
+The general rule he gave at 14:49: words on a cover or on the video are always styled, never a plain white line, and one accent colour from the brand.
 
 ### FILES - MUSE LIBRARY PATHS
 *الملفات ومسارات ميوز*
@@ -132,7 +141,7 @@ END
 ### BUILD - WHAT THE COMMANDS MAY DO
 *البناء: المسموح للأوامر*
 
-The build is ffmpeg, and only the filters the pack names are allowed: trim, atrim, setpts=PTS-STARTPTS, asetpts=PTS-STARTPTS, scale, crop, fps, concat, drawtext, overlay, format, and, for the one grade below and for nothing else, unsharp, eq and the blend that performs the loop-closing dissolve; and, once per file at most, the blend that performs the single join transition. Nothing else is added to a filter graph: no zoom, no pan, no speed change, no freeze frame, no colour grade, no blur, no sharpening, no noise filter, no equaliser. 1x is the only speed: a setpts divisor or an atempo is a defect, not a choice.
+The build is ffmpeg, and only the filters the pack names are allowed: trim, atrim, setpts=PTS-STARTPTS, asetpts=PTS-STARTPTS, scale, crop, fps, concat, drawtext, overlay, format, zoompan, tpad, and, for the one grade below and for nothing else, unsharp, eq and the blend that performs the loop-closing dissolve; and, once per file at most, the blend that performs the single join transition. For vertical clips only, zoompan is allowed once per clip, with d=1 at the source frame rate and the output dimensions unchanged, solely for the bounded punch-in in FOUR TESTED VERTICAL EDITS; it adds or interpolates no frames. tpad is allowed only with stop_mode=clone on an isolated one-frame segment containing the decisive killing-blow frame, for that rule’s single 0.2–0.6s hold, then the segment is joined back at that same point. Never use tpad to pad the end of the file. Nothing else is added to a filter graph: no other zoom, no pan, no speed change, no other freeze frame, no colour grade, no blur, no sharpening, no noise filter, no equaliser. 1x is the only speed: a setpts divisor or an atempo is a defect, not a choice.
 ONE TRANSITION, AT THE JOIN, AT MOST ONE PER FILE
 A transition is allowed now, on these terms and no others: one short transition per file, at the join between two segments, and never inside a segment. It is the only place a blend may be used beyond the loop-closing dissolve. A file with no transition is still correct, and a second transition in the same file is a defect.
 THE ONE GRADE - ONE CONSTANT AND ONE MEASURED TARGET
@@ -203,6 +212,20 @@ Judge a published reel by engaged views and average percentage viewed, never by 
 *إصدارات الأدوات*
 
 Record the first line of ffmpeg -version in the results log with the video. Never change the ffmpeg build mid-video: only between videos, after the export. HyperFrames is not used on Muse and no HyperFrames version is recorded for a Muse build; the results sheet's version column carries the ffmpeg line instead.
+
+### TOOL ROUTING - WHICH TOOL DOES WHICH JOB
+*توزيع الشغل على الأدوات*
+
+His instruction, 20 December 2026: use the best of the installed tools for each job we do, the best one for cutting, the best one for transitions, and so on. This table is the routing. It is not a list of everything installed; it is one tool per job, and it says where no tool applies.
+| Job | Tool | Where it runs |
+| Cut timing, and finding the hit or the banner in the audio | Librosa | Muse |
+| Transitions, title cards and stat cards | Video Shotcraft, which renders with Remotion inside its own template | Muse |
+| Animated numbers, counters and simple diagrams | Manim | Muse |
+| Impact sparks, combo counters and pixel wipes | PixelFX, with a caveat: it is 8-bit and reads as a sticker against 3D gameplay, so it is used only where a stylised effect is wanted | Muse |
+| Clip selection | No tool. Choosing the play stays a human and rule decision, made on the source before any build | - |
+| Covers and thumbnails | The same HyperFrames project as the video, which is his own rule. Video Shotcraft is the only installed tool that could render a clean text-only cover if a second style is ever wanted, and that is an experiment, not the default | HyperFrames, on his PC |
+| Final assembly and render | HyperFrames | His PC, not Muse |
+The four analysis and effect tools, Librosa, Video Shotcraft, Manim and PixelFX, run on Muse. The final assembly and render is HyperFrames on his PC, and no HyperFrames version is recorded for a Muse build.
 
 =====================================================================
 
