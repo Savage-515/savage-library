@@ -1,4 +1,4 @@
-# The three slots — Savage Gaming library v6.6
+# The three slots — Savage Gaming library v6.7
 
 ### THE THREE SLOTS
 *السلات التلاتة*
