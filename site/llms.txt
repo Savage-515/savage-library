@@ -1,8 +1,8 @@
-# Savage Gaming Prompt Library — v6.6
+# Savage Gaming Prompt Library — v6.7
 
 > The prompt library for building Savage Gaming videos: shared rules, 18 video formats, the handoff sheet, the ffmpeg build and export, and the publishing pack.
 
-Version v6.6 · built 2026-12-20 · sha256:3a71767b6644 · whole text 83,824 characters.
+Version v6.7 · built 2026-12-20 · sha256:517cc320de5e · whole text 85,181 characters.
 
 ## Read this first
 - [library.md](https://savage-515.github.io/savage-library/library.md): the whole library in one plain-markdown file, complete, nothing summarised.
@@ -11,14 +11,14 @@ Version v6.6 · built 2026-12-20 · sha256:3a71767b6644 · whole text 83,824 cha
 Some fetchers stop at about 50,000 characters. These are slices of the same text, in the order the library reads them:
 
 - [md/start.md](https://savage-515.github.io/savage-library/md/start.md): 3,360 characters
-- [md/platforms.md](https://savage-515.github.io/savage-library/md/platforms.md): 2,379 characters
-- [md/rules-1.md](https://savage-515.github.io/savage-library/md/rules-1.md): 41,113 characters
-- [md/rules-2.md](https://savage-515.github.io/savage-library/md/rules-2.md): 19,714 characters
+- [md/platforms.md](https://savage-515.github.io/savage-library/md/platforms.md): 2,513 characters
+- [md/rules-1.md](https://savage-515.github.io/savage-library/md/rules-1.md): 41,764 characters
+- [md/rules-2.md](https://savage-515.github.io/savage-library/md/rules-2.md): 19,715 characters
 - [md/formats.md](https://savage-515.github.io/savage-library/md/formats.md): 12,739 characters
 - [md/slots.md](https://savage-515.github.io/savage-library/md/slots.md): 1,129 characters
-- [md/pack.md](https://savage-515.github.io/savage-library/md/pack.md): 2,778 characters
-- [md/changelog-1.md](https://savage-515.github.io/savage-library/md/changelog-1.md): 43,658 characters
-- [md/changelog-2.md](https://savage-515.github.io/savage-library/md/changelog-2.md): 5,580 characters
+- [md/pack.md](https://savage-515.github.io/savage-library/md/pack.md): 3,351 characters
+- [md/changelog-1.md](https://savage-515.github.io/savage-library/md/changelog-1.md): 46,277 characters
+- [md/changelog-2.md](https://savage-515.github.io/savage-library/md/changelog-2.md): 5,581 characters
 
 ## The page
 - [index.html](https://savage-515.github.io/savage-library/): the same text as one page, in the order it is read.
