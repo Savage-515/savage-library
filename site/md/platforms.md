@@ -1,4 +1,4 @@
-# Platforms and workflow — Savage Gaming library v6.6
+# Platforms and workflow — Savage Gaming library v6.7
 
 ### PLATFORMS
 *المنصات*
@@ -9,7 +9,7 @@ Instagram: https://www.instagram.com/savagegaming.515/
 Facebook: https://www.facebook.com/savagegaming.515
 On-screen handle, exactly: @Savagegaming.515
 The YouTube link is current; it is swapped the day the handle changes.
-Vertical shorts (1080x1920) go to Shorts, TikTok, Reels and Facebook Reels; the 16:9 videos (13, 14-L, 15, 16, 17) go to YouTube and Facebook. Post at 14:00 Cairo time as the starting slot, moved only on the account's own numbers.
+Vertical shorts (1080x1920) go to Shorts, TikTok, Reels and Facebook Reels; the 16:9 videos (13, 14-L, 15, 16, 17) go to YouTube and Facebook. Post at 19:00 Cairo time as the starting slot, moved only on the account's own numbers. The days are the pattern already in the queue, Friday, Sunday, Monday and Wednesday, and a one-off date is added without changing it.
 Language: English only on all four platforms: YouTube, TikTok, Instagram and Facebook. Each platform gets its own English caption, tailored to that platform.
 Instagram and Facebook are measured through Muse, Meta's own agent, so their numbers arrive the same way YouTube's and TikTok's do. Nothing about the Instagram build changes: the English render is posted there as before.
 
