@@ -1,11 +1,15 @@
-# Change log — Savage Gaming library v6.7.1 (part 1 of 2)
+# Change log — Savage Gaming library v6.7.2 (part 1 of 2)
 
-### v6 to v6.7.1 change log — each change marked as a correction or as a decision
-*سجل تغييرات v6.7.1*
+### v6 to v6.7.2 change log — each change marked as a correction or as a decision
+*سجل تغييرات v6.7.2*
 
-# v6 to v6.7.1 change log
+# v6 to v6.7.2 change log
 
-Not part of the library text. This records, for each change in v6 to v6.7.1, whether it is a correction (evidence proves the old rule wrong) or a decision (his to make), what it replaces, and where it sits.
+Not part of the library text. This records, for each change in v6 to v6.7.2, whether it is a correction (evidence proves the old rule wrong) or a decision (his to make), what it replaces, and where it sits.
+
+## v6.7.2 - 20 December 2026
+
+**1. The closing ask is allowed on screen.** Type: correction, from Ahmed's approval at 14:01 on 20 December 2026. The vertical rules forbade any text a format does not name, which forbade the one ask in the last second that he approved and that the captions now carry. The closing ask is the single exception, and nothing else becomes allowed: the hook rule and the no-end-card rule are unchanged.
 
 ## v6.7.1 - 20 December 2026
 
