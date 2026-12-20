@@ -1,4 +1,4 @@
-# Publishing pack essentials — Savage Gaming library v6.7.1
+# Publishing pack essentials — Savage Gaming library v6.7.2
 
 ### PUBLISHING PACK ESSENTIALS
 *حزمة النشر*
